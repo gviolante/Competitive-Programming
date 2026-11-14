@@ -1,7 +1,6 @@
 /*
     Author: Gabriel Violante
-    CF Handle: SUPER_ZOIAO
-    Federal University of Minas Gerais (UFMG)
+    CF Handle: superzoiao
 */
 
 #include <bits/stdc++.h>
@@ -9,9 +8,8 @@
 using namespace std;
 
 // Definitions and Macros
-// #define int long long 
+#define int long long 
 
-#define printv(v) { for(auto& _xL : (v)) cout << _xL; } // Change the " " to eliminate/add spaces
 #define all(x) (x).begin(), (x).end()
 #define sz(x) (int)(x).size()
 #define forn(i, n) for (int i = 0; i < n; i++)
@@ -38,23 +36,13 @@ template<typename Head, typename... Tail> void dbg_out(Head H, Tail... T) { cerr
 
 // Problem Solution
 void solve() {
-    int n;
-    cin >> n;
-    
     
 }
 
 // Main
 int32_t main() {
     fast_io();
-    
-    int t;
-    cin >> t;
-    
-    while (t--) {
-        solve();
-        cout << endl;
-    }
-    
+    int t; cin >> t;
+    while (t--) solve();
     return 0;
 }
