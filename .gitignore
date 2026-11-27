@@ -1,0 +1,17 @@
+# Binários compilados e artefatos de build
+a.out
+*.out
+*.exe
+*.o
+*.bin
+workspace/solve
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Temporários do sistema e editores
+.DS_Store
+Thumbs.db
+*.swp
+*~
