@@ -42,21 +42,29 @@ void solve() {
     forn(i,n) cin >> pleft[i];
     forn(i,n) cin >> pright[i];
 
-    // The one of left chooses if he's going to buy or no and than change
-    // They know the prices, so they know the optimal choices (we're NOT using greedy here)
-    // SUNNY ->  left
-    // AUBREY -> right
+    // Custo beneficio de compra
+    vector<int> c(n);
+    forn(i,n) c[i] = pleft[i] - pright[i];
 
-    // E se eu fizer uma DP pra cada lado?
-    /*
-        OTIMO DO SUNNY
-        OTIMO DO AUBREY
-    */
-    vector<int> dp_left(n), dp_right(n);
-    forn(i,n) {
+    // A DP guarda o melhor saldo final que o jogador consegue computar
+    // dp[n] = 0;
+    // dp[n-1] = max(0, c[i])
 
-    }
+    // Dois cenários possíveis
+    // 1: Compra c[i] e garante dp[i+1]
+    // 2: Nao compra c[i] e garente -dp[i+1]
 
+    // dp[i] = max(c[i] + dp[i+1], -dp[i+1])
+
+    vector<int> dp(n+1, 0);
+    for (int i = n-1; i >= 0; i--)
+        dp[i] = max(c[i] + dp[i+1], -dp[i+1]);
+    
+    if (dp[0] == 0) cout << "Draw";
+    if (dp[0] > 0) cout << "Sunny";
+    if (dp[0] < 0) cout << "Aubrey";
+    cout << endl;
+    
 
 }
 
